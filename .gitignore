@@ -107,6 +107,10 @@ temp/
 
 # Webdev artifacts (checkpoint zips, migrations, etc.)
 .webdev/
+.manus-logs/
+mobile-preview.png
+preview-notes.md
+todo.md
 
 # Manus version file (auto-generated, not part of source)
 client/public/__manus__/version.json
